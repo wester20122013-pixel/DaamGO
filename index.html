@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>ДаамGO</title>
+    <link rel="icon" href="./img/logo.webp">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Unbounded:wght@700;900&display=swap">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <nav class="header-nav">
+                <a class="header-logo" href="./index.html">
+                    <img class="header-logo-img" src="./img/wordmark.webp" alt="ДаамGO">
+                </a>
+                <ul class="header-menu">
+                    <li class="header-item">
+                        <a href="./index.html" class="header-link" aria-current="page">Главная</a>
+                    </li>
+                    <li class="header-item">
+                        <a href="./menu.html" class="header-link">Меню</a>
+                    </li>
+                    <li class="header-item">
+                        <a href="./contacts.html" class="header-link">Контакты</a>
+                    </li>
+                </ul>
+                <button type="button" class="cart-button cart-open">Корзина · <span class="cart-count">0</span></button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="first">
+            <div class="container first-container">
+                <div class="first-content">
+                    <h1 class="first-title">Даам<span>GO</span></h1>
+                    <p class="first-tag">Кофейня · Fast Food</p>
+                    <p class="first-text">Добро пожаловать! Бургеры, шаурма, пицца, роллы, рамен, кофе и лимонады. Соберите заказ на сайте и отправьте его нам в WhatsApp.</p>
+                    <div class="first-actions">
+                        <a class="btn" href="./menu.html">Посмотреть меню</a>
+                        <button type="button" class="btn btn-ghost first-order">Заказать</button>
+                    </div>
+                </div>
+                <div class="first-images">
+                    <img class="first-burger" src="./img/hero-burger.webp" alt="Бургер">
+                    <img class="first-drink" src="./img/cappuccino.webp" alt="Капучино">
+                    <img class="first-roll" src="./img/roll-philadelphia.webp" alt="Роллы Филадельфия">
+                    <img class="first-pizza" src="./img/pizza-daamgo.webp" alt="Пицца ДаамGO">
+                </div>
+            </div>
+        </section>
+
+        <section class="fourth" id="about">
+            <div class="container">
+                <h2 class="section-title">О нас</h2>
+                <ul class="boxes">
+                    <li class="box">
+                        <h3 class="box-title">Кофейня и фаст фуд</h3>
+                        <p class="box-text">ДаамGO объединяет кофейню и фастфуд: горячий и холодный кофе, бургеры, шаурму, пиццу, роллы и супы.</p>
+                    </li>
+                    <li class="box">
+                        <h3 class="box-title">Для компании</h3>
+                        <p class="box-text">Комбо и сеты с пиццей, роллами, крылышками и напитками. От комбо на двоих до семейного сета.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="second" id="popular">
+            <div class="container">
+                <h2 class="section-title">Популярное</h2>
+                <ul class="cards popular-list">
+                    <li class="card" data-id="hit" data-price="1399">
+                        <div class="card-pic">
+                            <img class="card-img" loading="lazy" src="./img/hit-combo.webp" alt="Хит комбо">
+                        </div>
+                        <div class="card-info">
+                            <h5 class="card-title">Хит комбо</h5>
+                            <p class="card-text">Пицца «Пепперони», крылышки 10 шт, роллы «Калифорния» и «Филадельфия», картофель фри 1 порция, кола 1 л, соусы: сырный, красный, васаби</p>
+                            <div class="card-row">
+                                <span class="card-price">1 399 с</span>
+                                <div class="qty">
+                                    <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                    <span class="qty-num">1</span>
+                                    <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                </div>
+                            </div>
+                            <button type="button" class="btn card-btn">В корзину</button>
+                        </div>
+                    </li>
+                    <li class="card" data-id="super" data-price="1699">
+                        <div class="card-pic">
+                            <img class="card-img" loading="lazy" src="./img/super-combo.webp" alt="SUPER комбо">
+                        </div>
+                        <div class="card-info">
+                            <h5 class="card-title">SUPER комбо</h5>
+                            <p class="card-text">Фирменная пицца, крылышки 24 шт, Classic Hot Dog 2 шт, картофель фри 1 порция, кола 1 л, соусы: красный, сырный</p>
+                            <div class="card-row">
+                                <span class="card-price">1 699 с</span>
+                                <div class="qty">
+                                    <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                    <span class="qty-num">1</span>
+                                    <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                </div>
+                            </div>
+                            <button type="button" class="btn card-btn">В корзину</button>
+                        </div>
+                    </li>
+                    <li class="card" data-id="two" data-price="850">
+                        <div class="card-pic">
+                            <img class="card-img" loading="lazy" src="./img/combo-na-dvoih.webp" alt="Комбо на двоих">
+                        </div>
+                        <div class="card-info">
+                            <h5 class="card-title">Комбо на двоих</h5>
+                            <p class="card-text">Бургер Chicken Хрустящий 2 шт, картофель фри 2 порции, наггетсы 4 шт, кола 1 л, соус красный</p>
+                            <div class="card-row">
+                                <span class="card-price">850 с</span>
+                                <div class="qty">
+                                    <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                    <span class="qty-num">1</span>
+                                    <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                </div>
+                            </div>
+                            <button type="button" class="btn card-btn">В корзину</button>
+                        </div>
+                    </li>
+                    <li class="card" data-id="fav" data-price="1350">
+                        <div class="card-pic">
+                            <img class="card-img" loading="lazy" src="./img/lubimiy-set.webp" alt="Любимый сет">
+                        </div>
+                        <div class="card-info">
+                            <h5 class="card-title">Любимый сет</h5>
+                            <p class="card-text">Пицца «Маргарита», холодный ролл «Калифорния», холодные роллы «Лава» и «Дракон», наггетсы 6 шт, кола 1 л</p>
+                            <div class="card-row">
+                                <span class="card-price">1 350 с</span>
+                                <div class="qty">
+                                    <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                    <span class="qty-num">1</span>
+                                    <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                </div>
+                            </div>
+                            <button type="button" class="btn card-btn">В корзину</button>
+                        </div>
+                    </li>
+                    <li class="card" data-id="dbx" data-price="350">
+                        <div class="card-pic">
+                            <img class="card-img" loading="lazy" src="./img/burger-beef.webp" alt="Двойной Beef Deluxe XXL">
+                        </div>
+                        <div class="card-info">
+                            <h5 class="card-title">Двойной Beef Deluxe XXL</h5>
+                            <p class="card-text">Двойной бургер с говядиной</p>
+                            <div class="card-row">
+                                <span class="card-price">350 с</span>
+                                <div class="qty">
+                                    <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                    <span class="qty-num">1</span>
+                                    <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                </div>
+                            </div>
+                            <button type="button" class="btn card-btn">В корзину</button>
+                        </div>
+                    </li>
+                    <li class="card" data-id="shb">
+                        <div class="card-pic">
+                            <img class="card-img" loading="lazy" src="./img/shaurma-zapechennaya.webp" alt="Shawarma запечённая">
+                        </div>
+                        <div class="card-info">
+                            <h5 class="card-title">Shawarma запечённая</h5>
+                            <p class="card-text">Запечённая шаурма с говядиной или курицей</p>
+                            <div class="card-options" data-type="size">
+                                <button type="button" class="card-option" aria-pressed="true" data-price="280">XXL</button>
+                                <button type="button" class="card-option" aria-pressed="false" data-price="260">XL</button>
+                                <button type="button" class="card-option" aria-pressed="false" data-price="200">мини</button>
+                            </div>
+                            <div class="card-options" data-type="meat">
+                                <button type="button" class="card-option" aria-pressed="true">говядина</button>
+                                <button type="button" class="card-option" aria-pressed="false">курица</button>
+                            </div>
+                            <div class="card-row">
+                                <span class="card-price">280 с</span>
+                                <div class="qty">
+                                    <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                    <span class="qty-num">1</span>
+                                    <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                </div>
+                            </div>
+                            <button type="button" class="btn card-btn">В корзину</button>
+                        </div>
+                    </li>
+                    <li class="card" data-id="wings">
+                        <div class="card-pic">
+                            <img class="card-img" loading="lazy" src="./img/krylyshki.webp" alt="Крылышки">
+                        </div>
+                        <div class="card-info">
+                            <h5 class="card-title">Крылышки</h5>
+                            <p class="card-text">Выберите количество</p>
+                            <div class="card-options" data-type="size">
+                                <button type="button" class="card-option" aria-pressed="true" data-price="299">6 шт</button>
+                                <button type="button" class="card-option" aria-pressed="false" data-price="499">12 шт</button>
+                                <button type="button" class="card-option" aria-pressed="false" data-price="699">18 шт</button>
+                                <button type="button" class="card-option" aria-pressed="false" data-price="899">24 шт</button>
+                                <button type="button" class="card-option" aria-pressed="false" data-price="1199">30 шт</button>
+                            </div>
+                            <div class="card-row">
+                                <span class="card-price">299 с</span>
+                                <div class="qty">
+                                    <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                    <span class="qty-num">1</span>
+                                    <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                </div>
+                            </div>
+                            <button type="button" class="btn card-btn">В корзину</button>
+                        </div>
+                    </li>
+                    <li class="card" data-id="pdg" data-price="610">
+                        <div class="card-pic">
+                            <img class="card-img" loading="lazy" src="./img/pizza-daamgo.webp" alt="Пицца «ДаамGO»">
+                        </div>
+                        <div class="card-info">
+                            <h5 class="card-title">Пицца «ДаамGO»</h5>
+                            <p class="card-text">Фирменная пицца ДаамGO</p>
+                            <div class="card-row">
+                                <span class="card-price">610 с</span>
+                                <div class="qty">
+                                    <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                    <span class="qty-num">1</span>
+                                    <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                </div>
+                            </div>
+                            <button type="button" class="btn card-btn">В корзину</button>
+                        </div>
+                    </li>
+                </ul>
+                <p class="more"><a class="btn" href="./menu.html">Всё меню</a></p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">ДаамGO · Кофейня · Fast Food · Розы Азимова, 53/1</div>
+    </footer>
+
+    <button type="button" class="cart-button cart-float cart-open">🛒 <span class="cart-sum">0 с</span></button>
+
+    <div class="shade" hidden></div>
+
+    <aside class="cart" role="dialog" aria-modal="true" aria-label="Корзина" hidden>
+        <div class="cart-head">
+            <h2 class="cart-title">Ваш заказ</h2>
+            <button type="button" class="btn btn-ghost cart-close">Закрыть</button>
+        </div>
+        <div class="cart-lines"></div>
+        <div class="checkout">
+            <div class="cart-total">
+                <b>Итого</b>
+                <span class="card-price cart-total-price"></span>
+            </div>
+            <button type="button" class="btn cart-btn checkout-start">Оформить заказ</button>
+
+            <form class="form" novalidate hidden>
+                <label class="form-field">Ваше имя
+                    <input class="form-input" id="name" autocomplete="name">
+                </label>
+                <label class="form-field">Номер телефона
+                    <input class="form-input" id="phone" type="tel" autocomplete="tel" placeholder="+996">
+                </label>
+                <label class="form-field">Комментарий к заказу
+                    <textarea class="form-input" id="note" rows="3" placeholder="Пожелания"></textarea>
+                </label>
+                <div class="geo">
+                    <p class="geo-status" aria-live="polite" hidden></p>
+                    <button type="button" class="btn btn-ghost cart-btn geo-retry" hidden>📍 Определить геолокацию снова</button>
+                </div>
+                <p class="form-error" role="alert" hidden></p>
+                <button type="submit" class="btn cart-btn">Отправить заказ в WhatsApp</button>
+            </form>
+
+            <div class="done" hidden>
+                <p><b>Остался один шаг:</b> в WhatsApp нажмите «Отправить». Без этого кофейня заказ не получит.</p>
+                <a class="btn cart-btn done-link" target="_blank" rel="noopener">Открыть WhatsApp</a>
+                <p>Если WhatsApp не открылся, скопируйте текст и отправьте на +996 222 644 404.</p>
+                <pre class="done-message"></pre>
+                <button type="button" class="btn btn-ghost cart-btn done-copy">Скопировать текст заказа</button>
+                <button type="button" class="btn btn-ghost cart-btn done-clear">Я отправил, очистить корзину</button>
+            </div>
+        </div>
+    </aside>
+
+    <script src="./script.js"></script>
+</body>
+</html>

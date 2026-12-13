@@ -1,0 +1,1930 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Меню | ДаамGO</title>
+    <link rel="icon" href="./img/logo.webp">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Unbounded:wght@700;900&display=swap">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <nav class="header-nav">
+                <a class="header-logo" href="./index.html">
+                    <img class="header-logo-img" src="./img/wordmark.webp" alt="ДаамGO">
+                </a>
+                <ul class="header-menu">
+                    <li class="header-item">
+                        <a href="./index.html" class="header-link">Главная</a>
+                    </li>
+                    <li class="header-item">
+                        <a href="./menu.html" class="header-link" aria-current="page">Меню</a>
+                    </li>
+                    <li class="header-item">
+                        <a href="./contacts.html" class="header-link">Контакты</a>
+                    </li>
+                </ul>
+                <button type="button" class="cart-button cart-open">Корзина · <span class="cart-count">0</span></button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="third" id="menu">
+            <div class="container">
+                <h1 class="section-title">Меню</h1>
+            </div>
+            <div class="container menu-tools">
+                <input type="search" class="menu-search" id="search" placeholder="Поиск по названию" aria-label="Поиск по названию">
+                <div class="chips">
+                    <button type="button" class="chip" data-filter="all" aria-pressed="true">Все</button>
+                    <button type="button" class="chip" data-filter="combo" aria-pressed="false">Комбо и сеты</button>
+                    <button type="button" class="chip" data-filter="burger" aria-pressed="false">Бургеры</button>
+                    <button type="button" class="chip" data-filter="shawarma" aria-pressed="false">Шаурма</button>
+                    <button type="button" class="chip" data-filter="pizza" aria-pressed="false">Пицца</button>
+                    <button type="button" class="chip" data-filter="snack" aria-pressed="false">Крылья и снеки</button>
+                    <button type="button" class="chip" data-filter="rolls" aria-pressed="false">Роллы</button>
+                    <button type="button" class="chip" data-filter="soup" aria-pressed="false">Супы</button>
+                    <button type="button" class="chip" data-filter="side" aria-pressed="false">Гарниры и соусы</button>
+                    <button type="button" class="chip" data-filter="coffee" aria-pressed="false">Кофе</button>
+                    <button type="button" class="chip" data-filter="ice" aria-pressed="false">Айс-кофе</button>
+                    <button type="button" class="chip" data-filter="lemon" aria-pressed="false">Лимонады</button>
+                    <button type="button" class="chip" data-filter="smoothie" aria-pressed="false">Смузи</button>
+                </div>
+            </div>
+            <div class="container menu-catalog">
+                <!--Комбо и сеты-->
+                <div class="menu-category" data-category="combo">
+                    <h2 class="menu-category-title">Комбо и сеты</h2>
+                    <div class="menu-group">
+                        <ul class="cards">
+                            <li class="card" data-id="hit" data-price="1399">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/hit-combo.webp" alt="Хит комбо">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Хит комбо</h5>
+                                    <p class="card-text">Пицца «Пепперони», крылышки 10 шт, роллы «Калифорния» и «Филадельфия», картофель фри 1 порция, кола 1 л, соусы: сырный, красный, васаби</p>
+                                    <div class="card-row">
+                                        <span class="card-price">1 399 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="super" data-price="1699">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/super-combo.webp" alt="SUPER комбо">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">SUPER комбо</h5>
+                                    <p class="card-text">Фирменная пицца, крылышки 24 шт, Classic Hot Dog 2 шт, картофель фри 1 порция, кола 1 л, соусы: красный, сырный</p>
+                                    <div class="card-row">
+                                        <span class="card-price">1 699 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="two" data-price="850">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/combo-na-dvoih.webp" alt="Комбо на двоих">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Комбо на двоих</h5>
+                                    <p class="card-text">Бургер Chicken Хрустящий 2 шт, картофель фри 2 порции, наггетсы 4 шт, кола 1 л, соус красный</p>
+                                    <div class="card-row">
+                                        <span class="card-price">850 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="family" data-price="1699">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/semeiniy-set.webp" alt="Семейный сет">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Семейный сет</h5>
+                                    <p class="card-text">Детская пицца, холодные роллы «Самурай» и «Лава», запечённый ролл с курицей, темпура с лососем, картофель фри, кола 1 л</p>
+                                    <div class="card-row">
+                                        <span class="card-price">1 699 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="fav" data-price="1350">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/lubimiy-set.webp" alt="Любимый сет">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Любимый сет</h5>
+                                    <p class="card-text">Пицца «Маргарита», холодный ролл «Калифорния», холодные роллы «Лава» и «Дракон», наггетсы 6 шт, кола 1 л</p>
+                                    <div class="card-row">
+                                        <span class="card-price">1 350 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="mega" data-price="1469">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/mega-set.webp" alt="Мега сет">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Мега сет</h5>
+                                    <p class="card-text">Запечённые роллы с курицей, с лососем и «Калифорния», темпура с такуаном, с креветками и с угрём</p>
+                                    <div class="card-row">
+                                        <span class="card-price">1 469 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!--Бургеры-->
+                <div class="menu-category" data-category="burger">
+                    <h2 class="menu-category-title">Бургеры</h2>
+                    <div class="menu-group">
+                        <ul class="cards">
+                            <li class="card" data-id="dbx" data-price="350">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/burger-beef.webp" alt="Двойной Beef Deluxe XXL">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Двойной Beef Deluxe XXL</h5>
+                                    <p class="card-text">Двойной бургер с говядиной</p>
+                                    <div class="card-row">
+                                        <span class="card-price">350 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="bdx" data-price="270">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/burger-beef.webp" alt="Beef Deluxe XL">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Beef Deluxe XL</h5>
+                                    <p class="card-text">Бургер с говядиной, размер XL</p>
+                                    <div class="card-row">
+                                        <span class="card-price">270 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="dcp" data-price="290">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/burger-chicken.webp" alt="Двойной Chicken Prime XXL">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Двойной Chicken Prime XXL</h5>
+                                    <p class="card-text">Двойной куриный бургер</p>
+                                    <div class="card-row">
+                                        <span class="card-price">290 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="cp" data-price="240">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/burger-chicken.webp" alt="Chicken Prime XL">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Chicken Prime XL</h5>
+                                    <p class="card-text">Куриный бургер, размер XL</p>
+                                    <div class="card-row">
+                                        <span class="card-price">240 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="bc" data-price="300">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/burger-beef.webp" alt="Beef Cheese XL">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Beef Cheese XL</h5>
+                                    <p class="card-text">Бургер с говядиной и сыром</p>
+                                    <div class="card-row">
+                                        <span class="card-price">300 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="cc" data-price="280">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/burger-chicken.webp" alt="Chicken Cheese XL">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Chicken Cheese XL</h5>
+                                    <p class="card-text">Куриный бургер с сыром</p>
+                                    <div class="card-row">
+                                        <span class="card-price">280 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="cx" data-price="260">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/burger-chicken.webp" alt="Хрустящий Chicken XL">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Хрустящий Chicken XL</h5>
+                                    <p class="card-text">Бургер с хрустящей курицей</p>
+                                    <div class="card-row">
+                                        <span class="card-price">260 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!--Шаурма-->
+                <div class="menu-category" data-category="shawarma">
+                    <h2 class="menu-category-title">Шаурма</h2>
+                    <div class="menu-group">
+                        <ul class="cards">
+                            <li class="card" data-id="shb">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/shaurma-zapechennaya.webp" alt="Shawarma запечённая">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Shawarma запечённая</h5>
+                                    <p class="card-text">Запечённая шаурма с говядиной или курицей</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="280">XXL</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="260">XL</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="200">мини</button>
+                                    </div>
+                                    <div class="card-options" data-type="meat">
+                                        <button type="button" class="card-option" aria-pressed="true">говядина</button>
+                                        <button type="button" class="card-option" aria-pressed="false">курица</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">280 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="shc">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/shaurma-klassika.webp" alt="Shawarma классика">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Shawarma классика</h5>
+                                    <p class="card-text">Классическая шаурма с говядиной или курицей</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="250">XXL</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="240">XL</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="180">мини</button>
+                                    </div>
+                                    <div class="card-options" data-type="meat">
+                                        <button type="button" class="card-option" aria-pressed="true">говядина</button>
+                                        <button type="button" class="card-option" aria-pressed="false">курица</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">250 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!--Пицца-->
+                <div class="menu-category" data-category="pizza">
+                    <h2 class="menu-category-title">Пицца</h2>
+                    <div class="menu-group">
+                        <ul class="cards">
+                            <li class="card" data-id="pp" data-price="510">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/pizza-pepperoni.webp" alt="Пицца «Пепперони»">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Пицца «Пепперони»</h5>
+                                    <p class="card-text">Пицца</p>
+                                    <div class="card-row">
+                                        <span class="card-price">510 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="p4s" data-price="550">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/pizza-4-sezona.webp" alt="Пицца «4 сезона»">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Пицца «4 сезона»</h5>
+                                    <p class="card-text">Пицца</p>
+                                    <div class="card-row">
+                                        <span class="card-price">550 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="pmx" data-price="590">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/pizza-mexicanka.webp" alt="Пицца «Мексиканка»">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Пицца «Мексиканка»</h5>
+                                    <p class="card-text">Пицца</p>
+                                    <div class="card-row">
+                                        <span class="card-price">590 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="pdg" data-price="610">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/pizza-daamgo.webp" alt="Пицца «ДаамGO»">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Пицца «ДаамGO»</h5>
+                                    <p class="card-text">Фирменная пицца ДаамGO</p>
+                                    <div class="card-row">
+                                        <span class="card-price">610 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="p4c" data-price="589">
+                                <div class="card-pic card-pic-empty">
+                                    <img class="card-img" loading="lazy" src="./img/logo.webp" alt="Фото скоро">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Пицца «4 сыра»</h5>
+                                    <p class="card-text">Пицца</p>
+                                    <div class="card-row">
+                                        <span class="card-price">589 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="pmg" data-price="460">
+                                <div class="card-pic card-pic-empty">
+                                    <img class="card-img" loading="lazy" src="./img/logo.webp" alt="Фото скоро">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Пицца «Маргарита»</h5>
+                                    <p class="card-text">Пицца</p>
+                                    <div class="card-row">
+                                        <span class="card-price">460 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="pch" data-price="499">
+                                <div class="card-pic card-pic-empty">
+                                    <img class="card-img" loading="lazy" src="./img/logo.webp" alt="Фото скоро">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Пицца «Детская»</h5>
+                                    <p class="card-text">Пицца</p>
+                                    <div class="card-row">
+                                        <span class="card-price">499 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="pck" data-price="520">
+                                <div class="card-pic card-pic-empty">
+                                    <img class="card-img" loading="lazy" src="./img/logo.webp" alt="Фото скоро">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Пицца «Куриная»</h5>
+                                    <p class="card-text">Пицца</p>
+                                    <div class="card-row">
+                                        <span class="card-price">520 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="psp" data-price="629">
+                                <div class="card-pic card-pic-empty">
+                                    <img class="card-img" loading="lazy" src="./img/logo.webp" alt="Фото скоро">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Пицца «Шпинат»</h5>
+                                    <p class="card-text">Пицца</p>
+                                    <div class="card-row">
+                                        <span class="card-price">629 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="pam" data-price="629">
+                                <div class="card-pic card-pic-empty">
+                                    <img class="card-img" loading="lazy" src="./img/logo.webp" alt="Фото скоро">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Пицца «Американка»</h5>
+                                    <p class="card-text">Пицца</p>
+                                    <div class="card-row">
+                                        <span class="card-price">629 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!--Крылья и снеки-->
+                <div class="menu-category" data-category="snack">
+                    <h2 class="menu-category-title">Крылья и снеки</h2>
+                    <div class="menu-group">
+                        <ul class="cards">
+                            <li class="card" data-id="wings">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/krylyshki.webp" alt="Крылышки">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Крылышки</h5>
+                                    <p class="card-text">Выберите количество</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="299">6 шт</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="499">12 шт</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="699">18 шт</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="899">24 шт</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="1199">30 шт</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">299 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="nug">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/naggetsy.webp" alt="Наггетсы">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Наггетсы</h5>
+                                    <p class="card-text">Выберите количество</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="220">6 шт</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="290">9 шт</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="380">12 шт</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">220 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="hd" data-price="190">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/hot-dog.webp" alt="Classic Hot Dog">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Classic Hot Dog</h5>
+                                    <p class="card-text">Хот-дог</p>
+                                    <div class="card-row">
+                                        <span class="card-price">190 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="csb" data-price="299">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/club-sandwich.webp" alt="Клаб-сэндвич говядина чиз">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Клаб-сэндвич говядина чиз</h5>
+                                    <p class="card-text">Сэндвич с говядиной и сыром</p>
+                                    <div class="card-row">
+                                        <span class="card-price">299 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="csc" data-price="279">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/club-sandwich.webp" alt="Клаб-сэндвич курица чиз">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Клаб-сэндвич курица чиз</h5>
+                                    <p class="card-text">Сэндвич с курицей и сыром</p>
+                                    <div class="card-row">
+                                        <span class="card-price">279 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="qb" data-price="299">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/quesadilla.webp" alt="Кесадилья говядина">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Кесадилья говядина</h5>
+                                    <p class="card-text">Кесадилья с говядиной</p>
+                                    <div class="card-row">
+                                        <span class="card-price">299 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="qc" data-price="270">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/quesadilla.webp" alt="Кесадилья куриная">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Кесадилья куриная</h5>
+                                    <p class="card-text">Кесадилья с курицей</p>
+                                    <div class="card-row">
+                                        <span class="card-price">270 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="srb" data-price="260">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/step-roll.webp" alt="Степ-ролл говяжий">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Степ-ролл говяжий</h5>
+                                    <p class="card-text">Ролл в лепёшке с говядиной</p>
+                                    <div class="card-row">
+                                        <span class="card-price">260 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="src" data-price="250">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/step-roll.webp" alt="Степ-ролл куриный">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Степ-ролл куриный</h5>
+                                    <p class="card-text">Ролл в лепёшке с курицей</p>
+                                    <div class="card-row">
+                                        <span class="card-price">250 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="sd" data-price="190">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/shaurdog.webp" alt="Шаурдог">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Шаурдог</h5>
+                                    <p class="card-text">Сосиска с овощами в лепёшке</p>
+                                    <div class="card-row">
+                                        <span class="card-price">190 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!--Роллы-->
+                <div class="menu-category" data-category="rolls">
+                    <h2 class="menu-category-title">Роллы</h2>
+                    <div class="menu-group">
+                        <h3 class="menu-group-title">Жареные роллы</h3>
+                        <ul class="cards">
+                            <li class="card" data-id="r0" data-price="339">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-tempura-kurica.webp" alt="Темпура с курицей">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Темпура с курицей</h5>
+                                    <p class="card-text">Жареный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">339 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r1" data-price="349">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-tempura-losos.webp" alt="Темпура с лососем">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Темпура с лососем</h5>
+                                    <p class="card-text">Жареный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">349 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r2" data-price="359">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-tempura-krevetka.webp" alt="Темпура с креветкой">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Темпура с креветкой</h5>
+                                    <p class="card-text">Жареный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">359 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r3" data-price="349">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-tempura-ugor.webp" alt="Темпура с угрём">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Темпура с угрём</h5>
+                                    <p class="card-text">Жареный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">349 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r4" data-price="329">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-vulkan.webp" alt="Вулкан">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Вулкан</h5>
+                                    <p class="card-text">Жареный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">329 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r5" data-price="379">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-tempura-firmenniy.webp" alt="Темпура фирменный">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Темпура фирменный</h5>
+                                    <p class="card-text">Жареный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">379 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r6" data-price="439">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-tigaru-kurica.webp" alt="Тигару с курицей">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Тигару с курицей</h5>
+                                    <p class="card-text">Жареный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">439 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r7" data-price="449">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-tigaru-losos.webp" alt="Тигару с лососем">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Тигару с лососем</h5>
+                                    <p class="card-text">Жареный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">449 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="menu-group">
+                        <h3 class="menu-group-title">Запечённые роллы</h3>
+                        <ul class="cards">
+                            <li class="card" data-id="r8" data-price="379">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-zapech-losos.webp" alt="Запечённый с лососем">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Запечённый с лососем</h5>
+                                    <p class="card-text">Запечённый ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">379 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r9" data-price="369">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-zapech-kurica.webp" alt="Запечённый с курицей">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Запечённый с курицей</h5>
+                                    <p class="card-text">Запечённый ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">369 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r10" data-price="350">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-zapech-takuan.webp" alt="Запечённый такуан">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Запечённый такуан</h5>
+                                    <p class="card-text">Запечённый ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">350 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r11" data-price="379">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-zapech-california.webp" alt="Запечённый Калифорния">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Запечённый Калифорния</h5>
+                                    <p class="card-text">Запечённый ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">379 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r12" data-price="369">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-zapech-krab.webp" alt="Запечённый с крабом">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Запечённый с крабом</h5>
+                                    <p class="card-text">Запечённый ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">369 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r13" data-price="499">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-opal-philadelphia.webp" alt="Опалённая Филадельфия">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Опалённая Филадельфия</h5>
+                                    <p class="card-text">Запечённый ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">499 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="menu-group">
+                        <h3 class="menu-group-title">Холодные роллы</h3>
+                        <ul class="cards">
+                            <li class="card" data-id="r14" data-price="349">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-california.webp" alt="Калифорния">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Калифорния</h5>
+                                    <p class="card-text">Холодный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">349 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r15" data-price="399">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-philadelphia.webp" alt="Филадельфия">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Филадельфия</h5>
+                                    <p class="card-text">Холодный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">399 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r16" data-price="399">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-california-losos.webp" alt="Калифорния с лососем">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Калифорния с лососем</h5>
+                                    <p class="card-text">Холодный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">399 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r17" data-price="420">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-philadelphia-lux.webp" alt="Филадельфия люкс">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Филадельфия люкс</h5>
+                                    <p class="card-text">Холодный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">420 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r18" data-price="359">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-samurai.webp" alt="Самурай">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Самурай</h5>
+                                    <p class="card-text">Холодный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">359 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r19" data-price="369">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-drakon.webp" alt="Дракон">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Дракон</h5>
+                                    <p class="card-text">Холодный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">369 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r20" data-price="409">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-canada.webp" alt="Канада">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Канада</h5>
+                                    <p class="card-text">Холодный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">409 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="r21" data-price="349">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/roll-lava.webp" alt="Лава">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Лава</h5>
+                                    <p class="card-text">Холодный ролл</p>
+                                    <div class="card-row">
+                                        <span class="card-price">349 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!--Супы-->
+                <div class="menu-category" data-category="soup">
+                    <h2 class="menu-category-title">Супы</h2>
+                    <div class="menu-group">
+                        <ul class="cards">
+                            <li class="card" data-id="ram_b" data-price="350">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/ramen-govyazhiy.webp" alt="Рамен говяжий">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Рамен говяжий</h5>
+                                    <p class="card-text">Рамен с говядиной</p>
+                                    <div class="card-row">
+                                        <span class="card-price">350 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="ram_c" data-price="320">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/ramen-kuriniy.webp" alt="Рамен куриный">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Рамен куриный</h5>
+                                    <p class="card-text">Рамен с курицей</p>
+                                    <div class="card-row">
+                                        <span class="card-price">320 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="ram_s" data-price="299">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/ramen-syrniy.webp" alt="Рамен сырный">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Рамен сырный</h5>
+                                    <p class="card-text">Сырный рамен</p>
+                                    <div class="card-row">
+                                        <span class="card-price">299 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="tom" data-price="480">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/tom-yam.webp" alt="Том Ям">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Том Ям</h5>
+                                    <p class="card-text">С морепродуктами</p>
+                                    <div class="card-row">
+                                        <span class="card-price">480 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!--Гарниры и соусы-->
+                <div class="menu-category" data-category="side">
+                    <h2 class="menu-category-title">Гарниры и соусы</h2>
+                    <div class="menu-group">
+                        <ul class="cards">
+                            <li class="card" data-id="rustic" data-price="150">
+                                <div class="card-pic card-pic-empty">
+                                    <img class="card-img" loading="lazy" src="./img/logo.webp" alt="Фото скоро">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Картофель по-деревенски</h5>
+                                    <p class="card-text">Гарнир</p>
+                                    <div class="card-row">
+                                        <span class="card-price">150 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="fries" data-price="130">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/kartofel-fri.webp" alt="Картофель фри">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Картофель фри</h5>
+                                    <p class="card-text">Гарнир</p>
+                                    <div class="card-row">
+                                        <span class="card-price">130 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="s_red" data-price="30">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/sous-krasniy.webp" alt="Соус красный">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Соус красный</h5>
+                                    <p class="card-text">Соус</p>
+                                    <div class="card-row">
+                                        <span class="card-price">30 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="s_gar" data-price="30">
+                                <div class="card-pic card-pic-empty">
+                                    <img class="card-img" loading="lazy" src="./img/logo.webp" alt="Фото скоро">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Соус чесночный</h5>
+                                    <p class="card-text">Соус</p>
+                                    <div class="card-row">
+                                        <span class="card-price">30 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="s_ch" data-price="30">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/sous-syrniy.webp" alt="Соус сырный">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Соус сырный</h5>
+                                    <p class="card-text">Соус</p>
+                                    <div class="card-row">
+                                        <span class="card-price">30 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="s_hal" data-price="30">
+                                <div class="card-pic card-pic-empty">
+                                    <img class="card-img" loading="lazy" src="./img/logo.webp" alt="Фото скоро">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Соус халапеньо</h5>
+                                    <p class="card-text">Соус</p>
+                                    <div class="card-row">
+                                        <span class="card-price">30 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!--Кофе-->
+                <div class="menu-category" data-category="coffee">
+                    <h2 class="menu-category-title">Кофе</h2>
+                    <div class="menu-group">
+                        <ul class="cards">
+                            <li class="card" data-id="am">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/americano.webp" alt="Американо">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Американо</h5>
+                                    <p class="card-text">Горячий напиток</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="145">малый</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="175">большой</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">145 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="cap">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/cappuccino.webp" alt="Капучино">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Капучино</h5>
+                                    <p class="card-text">Горячий напиток</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="145">малый</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="215">большой</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">145 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="lat">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/latte.webp" alt="Латте">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Латте</h5>
+                                    <p class="card-text">Горячий напиток</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="145">малый</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="215">большой</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">145 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="fw" data-price="165">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/flat-white.webp" alt="Флэт уайт">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Флэт уайт</h5>
+                                    <p class="card-text">Горячий напиток</p>
+                                    <div class="card-row">
+                                        <span class="card-price">165 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="mat">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/matcha.webp" alt="Матча">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Матча</h5>
+                                    <p class="card-text">Горячий напиток</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="155">малый</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="225">большой</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">155 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!--Айс-кофе-->
+                <div class="menu-category" data-category="ice">
+                    <h2 class="menu-category-title">Айс-кофе</h2>
+                    <div class="menu-group">
+                        <ul class="cards">
+                            <li class="card" data-id="iam">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/ice-americano.webp" alt="Айс американо">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Айс американо</h5>
+                                    <p class="card-text">Холодный напиток</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="155">малый</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="215">большой</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">155 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="icap">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/ice-cappuccino.webp" alt="Айс капучино">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Айс капучино</h5>
+                                    <p class="card-text">Холодный напиток</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="155">малый</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="215">большой</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">155 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="ilat">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/ice-latte.webp" alt="Айс латте">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Айс латте</h5>
+                                    <p class="card-text">Холодный напиток</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="155">малый</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="225">большой</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">155 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="imat">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/ice-matcha.webp" alt="Айс матча">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Айс матча</h5>
+                                    <p class="card-text">Холодный напиток</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="155">малый</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="235">большой</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">155 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="ton">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/espresso-tonic.webp" alt="Эспрессо тоник">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Эспрессо тоник</h5>
+                                    <p class="card-text">Холодный напиток</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="155">малый</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="215">большой</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">155 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="frap">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/frappuccino.webp" alt="Фраппучино">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Фраппучино</h5>
+                                    <p class="card-text">Холодный напиток</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="155">малый</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="225">большой</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">155 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!--Лимонады-->
+                <div class="menu-category" data-category="lemon">
+                    <h2 class="menu-category-title">Лимонады</h2>
+                    <div class="menu-group">
+                        <ul class="cards">
+                            <li class="card" data-id="l1" data-price="295">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/lemonad-mango.webp" alt="Манго-маракуйя">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Манго-маракуйя</h5>
+                                    <p class="card-text">Лимонад</p>
+                                    <div class="card-row">
+                                        <span class="card-price">295 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="l2" data-price="260">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/lemonad-okean.webp" alt="Океан">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Океан</h5>
+                                    <p class="card-text">Лимонад</p>
+                                    <div class="card-row">
+                                        <span class="card-price">260 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="l3" data-price="250">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/mohito.webp" alt="Мохито классика">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Мохито классика</h5>
+                                    <p class="card-text">Лимонад</p>
+                                    <div class="card-row">
+                                        <span class="card-price">250 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="l4" data-price="260">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/mohito-klubnika.webp" alt="Мохито клубника">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Мохито клубника</h5>
+                                    <p class="card-text">Лимонад</p>
+                                    <div class="card-row">
+                                        <span class="card-price">260 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="l5" data-price="260">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/lemonad-ananas.webp" alt="Ананас-базилик">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Ананас-базилик</h5>
+                                    <p class="card-text">Лимонад</p>
+                                    <div class="card-row">
+                                        <span class="card-price">260 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="l6" data-price="260">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/lemonad-greipfrut.webp" alt="Грейпфрут">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Грейпфрут</h5>
+                                    <p class="card-text">Лимонад</p>
+                                    <div class="card-row">
+                                        <span class="card-price">260 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!--Смузи-->
+                <div class="menu-category" data-category="smoothie">
+                    <h2 class="menu-category-title">Смузи</h2>
+                    <div class="menu-group">
+                        <ul class="cards">
+                            <li class="card" data-id="m1">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/smoothie-mango.webp" alt="Манго-банан">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Манго-банан</h5>
+                                    <p class="card-text">Смузи</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="240">малый</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="290">большой</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">240 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="m2">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/smoothie-yagodniy.webp" alt="Ягодный микс">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Ягодный микс</h5>
+                                    <p class="card-text">Смузи</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="240">малый</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="290">большой</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">240 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="m3">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/smoothie-malina.webp" alt="Малина-клубника">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Малина-клубника</h5>
+                                    <p class="card-text">Смузи</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="240">малый</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="290">большой</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">240 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="m4">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/smoothie-shokolad.webp" alt="Шоколад-банан">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Шоколад-банан</h5>
+                                    <p class="card-text">Смузи</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="240">малый</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="290">большой</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">240 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                            <li class="card" data-id="m5">
+                                <div class="card-pic">
+                                    <img class="card-img" loading="lazy" src="./img/smoothie-matcha.webp" alt="Матча-банан">
+                                </div>
+                                <div class="card-info">
+                                    <h5 class="card-title">Матча-банан</h5>
+                                    <p class="card-text">Смузи</p>
+                                    <div class="card-options" data-type="size">
+                                        <button type="button" class="card-option" aria-pressed="true" data-price="240">малый</button>
+                                        <button type="button" class="card-option" aria-pressed="false" data-price="290">большой</button>
+                                    </div>
+                                    <div class="card-row">
+                                        <span class="card-price">240 с</span>
+                                        <div class="qty">
+                                            <button type="button" class="qty-btn" data-step="-1" aria-label="Меньше">−</button>
+                                            <span class="qty-num">1</span>
+                                            <button type="button" class="qty-btn" data-step="1" aria-label="Больше">+</button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn card-btn">В корзину</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <p class="empty menu-empty" hidden>Ничего не найдено. Проверьте название или выберите «Все».</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">ДаамGO · Кофейня · Fast Food · Розы Азимова, 53/1</div>
+    </footer>
+
+    <button type="button" class="cart-button cart-float cart-open">🛒 <span class="cart-sum">0 с</span></button>
+
+    <div class="shade" hidden></div>
+
+    <aside class="cart" role="dialog" aria-modal="true" aria-label="Корзина" hidden>
+        <div class="cart-head">
+            <h2 class="cart-title">Ваш заказ</h2>
+            <button type="button" class="btn btn-ghost cart-close">Закрыть</button>
+        </div>
+        <div class="cart-lines"></div>
+        <div class="checkout">
+            <div class="cart-total">
+                <b>Итого</b>
+                <span class="card-price cart-total-price"></span>
+            </div>
+            <button type="button" class="btn cart-btn checkout-start">Оформить заказ</button>
+
+            <form class="form" novalidate hidden>
+                <label class="form-field">Ваше имя
+                    <input class="form-input" id="name" autocomplete="name">
+                </label>
+                <label class="form-field">Номер телефона
+                    <input class="form-input" id="phone" type="tel" autocomplete="tel" placeholder="+996">
+                </label>
+                <label class="form-field">Комментарий к заказу
+                    <textarea class="form-input" id="note" rows="3" placeholder="Пожелания"></textarea>
+                </label>
+                <div class="geo">
+                    <p class="geo-status" aria-live="polite" hidden></p>
+                    <button type="button" class="btn btn-ghost cart-btn geo-retry" hidden>📍 Определить геолокацию снова</button>
+                </div>
+                <p class="form-error" role="alert" hidden></p>
+                <button type="submit" class="btn cart-btn">Отправить заказ в WhatsApp</button>
+            </form>
+
+            <div class="done" hidden>
+                <p><b>Остался один шаг:</b> в WhatsApp нажмите «Отправить». Без этого кофейня заказ не получит.</p>
+                <a class="btn cart-btn done-link" target="_blank" rel="noopener">Открыть WhatsApp</a>
+                <p>Если WhatsApp не открылся, скопируйте текст и отправьте на +996 222 644 404.</p>
+                <pre class="done-message"></pre>
+                <button type="button" class="btn btn-ghost cart-btn done-copy">Скопировать текст заказа</button>
+                <button type="button" class="btn btn-ghost cart-btn done-clear">Я отправил, очистить корзину</button>
+            </div>
+        </div>
+    </aside>
+
+    <script src="./script.js"></script>
+</body>
+</html>
